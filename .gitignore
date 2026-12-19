@@ -1,0 +1,4 @@
+data/*.tsv.gz
+data/metabolic_subsystems.tsv
+human-gem/
+__pycache__/
