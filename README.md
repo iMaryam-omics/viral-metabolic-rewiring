@@ -17,8 +17,9 @@ And a second question that decides how the first one should be read: a virus
 switches on the interferon response, and the interferon response alone changes
 a cell's physiology. **So is any metabolic shift simply the antiviral
 programme, rather than something the virus does to metabolism?** The dataset
-contains interferon-beta-treated cells with no virus, which is used here as a
-non-viral control column.
+contains interferon-beta-treated cells with no virus, used here as a non-viral
+control column. It is a partial proxy only: one cytokine stands in for a response
+that also runs through other interferon types and NF-kB.
 
 ## Approach
 
@@ -44,11 +45,12 @@ threonine metabolism fall significantly in six of the eleven infections, across
 three virus families. Cholesterol biosynthesis is the sharpest single effect in
 SARS-CoV-2 (median log2FC 1.4 below background in Calu-3).
 
-**It is not just the interferon response.** Interferon-beta alone moves 1,883
-genes at FDR 5% — a real response — but **not one** of the 86 metabolic
+**Interferon-beta alone does not reproduce it.** Interferon-beta alone moves
+1,883 genes at FDR 5% — a real response — but **not one** of the 86 metabolic
 subsystems shifts significantly. The rightmost column of the heatmap is flat.
-Whatever is happening to metabolism is tied to infection, not to the antiviral
-programme the infection triggers.
+Interferon-beta is one cytokine, not the whole antiviral programme, so this does
+not rule out an interferon-driven mechanism in general. What it does show is that
+the metabolic shift is not explained by interferon-beta exposure on its own.
 
 **The effect tracks how productive the infection is.** The contrasts with
 little transcriptional response (A549 at low MOI, which lacks ACE2) show
@@ -64,7 +66,8 @@ dose behaviour and is a point in favour of the signal being real.
 - Two of the contrasts have only two replicates per group.
 - Subsystem membership in Human-GEM is coarse, and genes belong to several
   subsystems, so neighbouring sets are not independent.
-- The interferon control is a single cell type at one time point.
+- The interferon control is one cytokine, in a single cell type, at one time
+  point. It cannot speak for the antiviral response as a whole.
 
 ## Next steps
 
